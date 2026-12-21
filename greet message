@@ -1,0 +1,23 @@
+import { useState } from "react"
+
+function App() {
+  const[name, setName]=useState("");
+  const[message, setMessage]=useState("");
+  function handle(event) {
+    setMessage("Hello " + name + " welcome to React");
+  }
+  return(
+    <div>
+      <input 
+      type="text"
+      onChange={(event)=>setName(event.target.value)}
+      placeholder="enter the name"
+      />
+      <button onClick={handle}>greet me</button>
+            {message && <h1>{message}</h1>}
+
+
+    </div>
+  )
+}
+export default App;
