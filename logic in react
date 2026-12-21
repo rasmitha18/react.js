@@ -1,0 +1,9 @@
+function App(){
+const isPassed=true;
+return (
+  <div>
+    {isPassed && <h1>Congratulations! You Passed</h1>}
+  </div>
+)
+}
+export default App;
