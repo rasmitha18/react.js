@@ -1,0 +1,25 @@
+import { useState } from "react";;
+function App() {
+  const[student,setStudent]=useState(
+    {
+  name: "Priya",
+  age: 20
+});
+
+return (
+  <div>
+    <h1>{student.name}</h1>
+    
+<p>{student.age}</p>
+    <button onClick={() => setStudent({
+  ...student,
+  name: "Priya"
+})}>
+  Change Name
+</button>
+    
+  </div>
+)
+
+}
+export default App;
