@@ -1,0 +1,21 @@
+import { useState } from "react";
+function App() {
+  const[skill,setSkill]=useState(
+    [" java"," python"]
+  )
+
+return (
+  <div>
+     <h1>{skill}</h1>
+     {skill.map((item, index) => (
+  <p key={index}>{item}</p>
+))}
+
+     
+     <button onClick={()=>setSkill([...skill,
+      " javascript"]
+     )}>change</button>
+  </div>
+)
+}
+export default App;
